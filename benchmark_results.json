@@ -1,0 +1,30 @@
+[
+  {
+    "Model":"Custom CNN",
+    "Val Acc":0.7694,
+    "Val F1":0.7608,
+    "Test Acc":0.7694,
+    "Top-3":0.9148,
+    "Precision":0.8111,
+    "Recall":0.7701,
+    "F1":0.7682,
+    "Params (M)":0.989,
+    "Size (MB)":3.9729,
+    "ms\/img":1.7655,
+    "Train (min)":7.4134
+  },
+  {
+    "Model":"ResNet-50",
+    "Val Acc":0.9699,
+    "Val F1":0.9696,
+    "Test Acc":0.9649,
+    "Top-3":0.9925,
+    "Precision":0.9673,
+    "Recall":0.9656,
+    "F1":0.9652,
+    "Params (M)":23.5859,
+    "Size (MB)":94.6611,
+    "ms\/img":12.4516,
+    "Train (min)":4.1886
+  }
+]
